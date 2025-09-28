@@ -1,0 +1,5 @@
+2025-07-15 09:39:21,584 - DEBUG - Ceci est un message de débogage
+2025-07-15 09:39:21,584 - INFO - Ceci est un message d'information
+2025-07-15 09:39:21,584 - WARNING - Ceci est un message d'avertissement
+2025-07-15 09:39:21,584 - ERROR - Ceci est un message d'erreur
+2025-07-15 09:39:21,584 - CRITICAL - Ceci est un message critique
